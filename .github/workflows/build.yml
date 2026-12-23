@@ -1,13 +1,7 @@
 name: Build SaveGuard for All Platforms
 
 on:
-  push:
-    branches: [ main, develop ]
-  pull_request:
-    branches: [ main ]
-  release:
-    types: [ published ]
-
+  workflow_dispatch:
 jobs:
   build-windows:
     runs-on: windows-latest
